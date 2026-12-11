@@ -111,6 +111,10 @@ a:hover {
   gap: 1rem;
 }
 
+.nav-inner-end {
+  justify-content: flex-end;
+}
+
 .site-brand {
   color: var(--text);
   font-weight: 600;
