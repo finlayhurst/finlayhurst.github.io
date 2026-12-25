@@ -6,6 +6,14 @@
   <title>CV | Finlay Hurst</title>
   <meta name="description" content="Curriculum Vitae of Finlay Hurst, PhD researcher in computer vision and wildlife monitoring at UCL and ZSL.">
   <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -15,6 +23,15 @@
       <div class="nav-links">
         <a href="../">About</a>
         <a class="active" href="./">CV</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+          </svg>
+        </button>
       </div>
     </nav>
   </header>
@@ -130,7 +147,7 @@
           <div>
             <h3 class="entry-role">Doctoral Researcher</h3>
             <p class="entry-org">UCL (REBL &amp; People and Nature Lab) &amp; Zoological Society of London</p>
-            <p class="entry-detail">Computer vision and deep learning for global cheetah monitoring.</p>
+            <p class="entry-detail">Computer vision and deep learning for global wild cat monitoring, using cheetahs as a case study.</p>
           </div>
         </div>
 
@@ -215,12 +232,6 @@
     </div>
   </footer>
 
-  <script>
-    document.querySelectorAll(".js-email-text").forEach(function (el) {
-      var addr = el.dataset.u + "@" + el.dataset.d;
-      el.setAttribute("href", "mailto:" + addr);
-      el.textContent = addr;
-    });
-  </script>
+  <script src="../assets/js/site.js"></script>
 </body>
 </html>
